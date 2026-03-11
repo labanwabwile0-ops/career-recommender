@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>About Career Recommender</title>
+    <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <!-- Navigation bar -->
+    <nav>
+        <div class="nav-container">
+            <h2 class="logo">Career Recommender</h2>
+            <ul class="nav-links">
+                <li><a href="/">Home</a></li>
+                <li><a href="/about">About</a></li>
+                <!-- Fixed: points to homepage form -->
+                <li><a href="/#career-form">Predict</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Content section -->
+    <div class="content">
+        <h1>About Career Recommender</h1>
+        <p>
+            Career Recommender is an AI-powered tool designed to help students and professionals
+            discover their ideal career paths. By analyzing your favorite subjects, interests,
+            and skill levels, our system provides tailored predictions to guide your journey.
+        </p>
+        <p>
+            Built with Flask and scikit-learn, the recommender combines machine learning with
+            a user-friendly interface to deliver fast, accurate, and insightful results.
+        </p>
+        <p>
+            Whether you’re exploring new opportunities or validating your current path,
+            Career Recommender is here to support your growth.
+        </p>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Career Recommender | Built with Flask & scikit-learn</p>
+        <p>
+            <a href="/">Home</a> | 
+            <a href="/about">About</a> | 
+            <!-- Fixed: points to homepage form -->
+            <a href="/#career-form">Predict</a>
+        </p>
+    </footer>
+<script>
+    window.addEventListener("load", function() {
+        document.body.classList.add("loaded");
+    });
+</script>
+
+</body>
+</html>

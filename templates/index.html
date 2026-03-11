@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Career Recommender</title>
+    <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <!-- Navigation bar -->
+    <nav>
+        <div class="nav-container">
+            <h2 class="logo">Career Recommender</h2>
+            <ul class="nav-links">
+                <li><a href="/">Home</a></li>
+                <li><a href="/about">About</a></li>
+                <li><a href="/#career-form">Predict</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero section -->
+    <section class="hero">
+        <h1>AI Career Recommender 🤖</h1>
+        <p>Discover your ideal career path by aligning your passions, skills, and interests with AI-powered predictions.</p>
+        <div class="hero-buttons">
+            <a href="#career-form" class="btn-primary">Predict Career</a>
+            <a href="/about" class="btn-secondary">Learn More</a>
+        </div>
+    </section>
+
+    <!-- Features section -->
+    <section class="features">
+        <h2>Why Use Career Recommender?</h2>
+        <div class="feature-grid">
+            <div class="feature">✨ AI-powered predictions</div>
+            <div class="feature">✅ Easy to use</div>
+            <div class="feature">🚀 Fast results</div>
+            <div class="feature">📊 Based on real data</div>
+        </div>
+    </section>
+
+    <!-- Form section -->
+    <form id="career-form" action="/predict" method="post">
+        <h1>Find Your Career Path</h1>
+
+        <label for="favorite_subject">Favorite Subject:</label>
+        <select name="favorite_subject" id="favorite_subject">
+            <option>Math</option>
+            <option>Computer Studies</option>
+            <option>Physics</option>
+            <option>Economics</option>
+            <option>Business Studies</option>
+            <option>English</option>
+            <option>Biology</option>
+            <option>Chemistry</option>
+            <option>History</option>
+            <option>Political Science</option>
+            <option>Literature</option>
+            <option>Music</option>
+            <option>Sociology</option>
+            <option>Art</option>
+            <option>Statistics</option> <!-- NEW -->
+        </select><br><br>
+
+        <label for="interest_area">Interest Area:</label>
+        <select name="interest_area" id="interest_area">
+            <option>Technology</option>
+            <option>Business</option>
+            <option>Education</option>
+            <option>Health</option>
+            <option>Creative</option>
+            <option>Medicine</option>
+            <option>Engineering</option>
+            <option>Legal Studies</option>
+            <option>Social Sciences</option>
+            <option>Creative Arts</option>
+        </select><br><br>
+
+        <label for="skill_level">Skill Level:</label>
+        <select name="skill_level" id="skill_level">
+            <option>Beginner</option>
+            <option>Intermediate</option>
+            <option>Advanced</option>
+        </select><br><br>
+
+        <label for="work_style">Work Style:</label>
+        <select name="work_style" id="work_style">
+            <option>Independent</option>
+            <option>Team-oriented</option>
+            <option>Leadership</option>
+            <option>Research-focused</option>
+            <option>People-oriented</option>
+            <option>Hands-on</option>
+            <option>Analytical</option>
+        </select><br><br>
+
+        <label for="career_goal">Career Goal:</label>
+        <select name="career_goal" id="career_goal">
+            <option>High income</option>
+            <option>Social impact</option>
+            <option>Innovation</option>
+            <option>Stability</option>
+            <option>Save lives</option>
+            <option>Research</option>
+            <option>Clinical Practice</option>
+            <option>Specialization</option>
+            <option>Policy Advocacy</option>
+        </select><br><br>
+
+        <label for="preferred_industry">Preferred Industry:</label>
+        <select name="preferred_industry" id="preferred_industry">
+            <option>Healthcare</option>
+            <option>Finance</option>
+            <option>IT</option>
+            <option>Education</option>
+            <option>Media</option>
+            <option>Startups</option>
+            <option>Engineering</option>
+            <option>Legal</option>
+            <option>Government</option>
+            <option>NGOs</option>
+            <option>Social Services</option>
+            <option>Arts</option>
+            <option>Corporate</option> <!-- NEW -->
+        </select><br><br>
+
+        <label for="personality_trait">Personality Trait:</label>
+        <select name="personality_trait" id="personality_trait">
+            <option>Analytical</option>
+            <option>Creative</option>
+            <option>Empathetic</option>
+            <option>Organized</option>
+            <option>Detail-oriented</option>
+            <option>Logical</option>
+            <option>Compassionate</option>
+            <option>Resilient</option>
+            <option>Curious</option>
+            <option>Innovative</option>
+            <option>Strategic</option>
+        </select><br><br>
+
+        <label for="extracurriculars">Extracurriculars:</label>
+        <select name="extracurriculars" id="extracurriculars">
+            <option>Coding Club</option>
+            <option>Debate Club</option>
+            <option>Drama Club</option>
+            <option>Art Club</option>
+            <option>Film Club</option>
+            <option>Medical Club</option>
+            <option>Entrepreneurship Club</option>
+            <option>Community Volunteering</option>
+            <option>Hospital Internships</option>
+            <option>Emergency Response</option>
+            <option>Health Awareness</option>
+            <option>Childcare Support</option>
+            <option>Elder Care Support</option>
+            <option>NGO Activities</option>
+            <option>Creative Arts</option>
+            <option>Design & Architecture</option>
+            <option>Philosophy & Ethics Clubs</option>
+            <option>History & Museum Activities</option>
+            <option>Special Campaigns</option>
+            <!-- NEW options from CSV -->
+            <option>Student Council</option>
+            <option>Statistics Club</option>
+            <option>Electronics Club</option>
+            <option>Hacking Club</option>
+            <option>Writing Club</option>
+            <option>Investment Club</option>
+            <option>Volunteering</option>
+        </select><br><br>
+
+        <label for="location_preference">Location Preference:</label>
+        <select name="location_preference" id="location_preference">
+            <option>Urban</option>
+            <option>Rural</option>
+            <option>Remote</option>
+            <option>International</option>
+        </select><br><br>
+
+        <button type="submit">Predict Career</button>
+    </form>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Career Recommender | Built with Flask & scikit-learn</p>
+        <p>
+            <a href="/">Home</a> | 
+            <a href="/about">About</a> | 
+            <a href="#career-form">Predict</a>
+        </p>
+    </footer>
+
+    <script>
+        window.addEventListener("load", function() {
+            document.body.classList.add("loaded");
+        });
+    </script>
+</body>
+</html>

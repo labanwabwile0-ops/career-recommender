@@ -1,0 +1,677 @@
+/* Smooth page fade-in */
+body {
+    opacity: 0;
+    transition: opacity 0.6s ease-in-out;
+}
+
+body.loaded {
+    opacity: 1;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Navigation bar */
+nav {
+    background: #0078d7;
+    color: white;
+    padding: 10px 0;
+}
+
+.nav-container {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    margin: 0;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+.nav-links li {
+    margin-left: 20px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+.nav-links a:hover {
+    text-decoration: underline;
+}
+
+/* General page styling */
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+/* Title */
+h1 {
+    color: #333;
+    margin-top: 40px;
+}
+
+/* Form container */
+form {
+    background: #fff;
+    padding: 20px 40px;
+    margin: 40px auto;
+    width: 400px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: left;
+}
+
+/* Labels */
+label {
+    display: block;
+    margin: 15px 0 5px;
+    font-weight: bold;
+    color: #444;
+}
+
+/* Dropdowns */
+select {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+/* Button */
+button {
+    margin-top: 20px;
+    width: 100%;
+    padding: 10px;
+    background: #0078d7;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #005a9e;
+}
+
+/* Result page */
+h2 {
+    margin-top: 50px;
+    color: #0078d7;
+}
+a {
+    display: inline-block;
+    margin-top: 20px;
+    text-decoration: none;
+    color: #0078d7;
+}
+a:hover {
+    text-decoration: underline;
+}
+
+/* Content section */
+.content {
+    width: 80%;
+    margin: 40px auto;
+    background: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: left;
+}
+
+.content h1 {
+    color: #0078d7;
+    margin-bottom: 20px;
+}
+
+.content p {
+    line-height: 1.6;
+    color: #444;
+    margin-bottom: 15px;
+}
+
+/* Footer styling */
+footer {
+    margin-top: 40px;
+    padding: 15px;
+    background-color: #f4f4f9;   /* light background */
+    text-align: center;
+    font-size: 14px;
+    color: #555;                 /* subtle text color */
+    border-top: 1px solid #ddd;  /* thin line above footer */
+}
+
+footer a {
+    color: #0078d7;              /* link color */
+    text-decoration: none;
+    margin: 0 8px;
+    font-weight: bold;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+/* Hero section (homepage) */
+.hero {
+    background: linear-gradient(to right, #0078d7, #005a9e);
+    color: white;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+    color: #fff;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.hero-buttons .btn-primary,
+.hero-buttons .btn-secondary {
+    display: inline-block;
+    padding: 12px 25px;
+    margin: 10px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn-primary {
+    background: #fff;
+    color: #0078d7;
+}
+
+.btn-secondary {
+    background: transparent;
+    border: 2px solid #fff;
+    color: #fff;
+}
+
+.btn-primary:hover {
+    background: #f4f4f9;
+}
+
+.btn-secondary:hover {
+    background: #0078d7;
+    color: #fff;
+}
+
+/* Hero Header for Results Page */
+.results-hero {
+    background: linear-gradient(to right, #0078d7, #005a9e);
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+    border-bottom: 4px solid #004080;
+}
+
+.results-hero h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+    color: #fff;
+}
+
+.results-hero p {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #e0e0e0;
+}
+
+/* Features section */
+.features {
+    background: #fff;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.features h2 {
+    color: #0078d7;
+    margin-bottom: 30px;
+}
+
+.feature-grid {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.feature {
+    background: #f4f6f9;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    font-size: 16px;
+    min-width: 180px;
+}
+
+/* Result card styling */
+.result-card {
+    background: #fff;
+    padding: 40px;
+    margin: 60px auto;
+    width: 500px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    text-align: center;
+}
+
+/* ... (rest of your result card, pills, checklist, grid layout styles remain unchanged) ... */
+
+
+.result-card h2 {
+    color: #0078d7;
+    margin-bottom: 20px;
+}
+
+.prediction {
+    font-size: 22px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 30px;
+}
+
+.result-card .btn-primary {
+    display: inline-block;
+    padding: 12px 25px;
+    border-radius: 6px;
+    background: #0078d7;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.result-card .btn-primary:hover {
+    background: #005a9e;
+}
+
+/* Results list styling */
+.result-card ol {
+    list-style: decimal inside;
+    padding: 0;
+    margin: 20px 0;
+    text-align: left;
+}
+
+.result-card li {
+    font-size: 18px;
+    margin: 12px 0;
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+    color: #444;
+}
+
+/* Highlight top career (#1) */
+.result-card ol li:first-child {
+    font-size: 20px;
+    font-weight: bold;
+    color: #0078d7; /* your brand blue */
+    background: #f0f8ff; /* subtle highlight */
+    border-radius: 6px;
+    padding: 14px;
+}
+
+/* Confidence percentage styling */
+.result-card li strong {
+    color: #222;
+}
+
+/* Fade-in animation for results */
+.result-card {
+    animation: fadeIn 0.8s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.results-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin: 40px auto;
+    max-width: 800px;
+}
+
+.result-card {
+    background: #fff;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.result-card h2, .result-card h3 {
+    margin-bottom: 15px;
+    color: #0078d7;
+}
+
+.result-card ul, .result-card ol {
+    margin-left: 20px;
+}
+
+.btn-primary {
+    display: inline-block;
+    background: #0078d7;
+    color: #fff;
+    padding: 12px 20px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    text-align: center;
+}
+
+.btn-primary:hover {
+    background: #005a9e;
+}
+
+.result-card p {
+    margin-bottom: 15px;
+    color: #444;
+}
+
+.result-card .btn-primary {
+    display: inline-block;
+    margin-top: 10px;
+}
+
+/* Pill badges for Alternative Careers */
+.pill-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;              /* more spacing between pills */
+    margin-top: 15px;
+    justify-content: center;
+}
+
+.pill {
+    background: #0078d7;    /* brand blue */
+    color: white;
+    padding: 10px 20px;     /* bigger pill size */
+    border-radius: 25px;    /* more rounded */
+    font-size: 16px;        /* larger text */
+    font-weight: 600;       /* bolder text */
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15); /* subtle shadow */
+    transition: all 0.3s ease;
+}
+
+.pill:hover {
+    background: #005a9e;    /* darker blue on hover */
+    transform: scale(1.05); /* slight zoom effect */
+    cursor: pointer;
+}
+
+/* Grid layout for results */
+.grid-layout {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 25px;
+    margin: 40px auto;
+    max-width: 1000px;
+}
+
+/* Checklist style for Next Steps */
+.checklist li {
+    margin: 10px 0;
+    padding: 8px 12px;
+    background: #f5f7fa;
+    border-left: 4px solid #0078d7;
+    font-weight: 500;
+    text-align: left;
+}
+
+/* Pill badges */
+.pill-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: center;
+}
+
+.pill {
+    background: #0078d7;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 25px;
+    font-size: 15px;
+    font-weight: 600;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+    transition: all 0.3s ease;
+}
+
+.pill:hover {
+    background: #005a9e;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+
+/* Homepage primary button (white style) */
+.btn-home-primary {
+    background: #fff;
+    color: #0078d7;
+    padding: 12px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+}
+
+.btn-home-primary:hover {
+    background: #f4f4f9;
+}
+
+/* Restore homepage hero button style */
+.hero .btn-primary {
+    background: #fff;
+    color: #0078d7;
+    border: none;
+}
+
+.hero .btn-primary:hover {
+    background: #f4f4f9;
+    color: #005a9e;
+}
+
+/* Hero Header for Results Page */
+.results-hero {
+    background: linear-gradient(to right, #0078d7, #005a9e);
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+    border-bottom: 4px solid #004080;
+}
+
+.results-hero h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+    color: #fff;
+}
+
+.results-hero p {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #e0e0e0;
+}
+
+/* Grid layout for results */
+.grid-layout {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 25px;
+    margin: 40px auto;
+    max-width: 1000px;
+}
+
+/* Checklist style */
+.checklist li {
+    margin: 10px 0;
+    padding: 8px 12px;
+    background: #f5f7fa;
+    border-left: 4px solid #0078d7;
+    font-weight: 500;
+    text-align: left;
+}
+
+/* Pill badges */
+.pill-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: center;
+}
+
+.pill {
+    background: #0078d7;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 25px;
+    font-size: 15px;
+    font-weight: 600;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+    transition: all 0.3s ease;
+}
+
+.pill:hover {
+    background: #005a9e;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+
+/* Job Insights table */
+.insights-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.insights-table td {
+    padding: 8px;
+    border-bottom: 1px solid #eee;
+    text-align: left;
+}
+
+/* Hero Header for Results Page */
+.results-hero {
+    background: linear-gradient(to right, #0078d7, #005a9e);
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+    border-bottom: 4px solid #004080;
+}
+
+.results-hero h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+    color: #fff;
+}
+
+.results-hero p {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #e0e0e0;
+}
+
+/* Balanced Grid Layout */
+.grid-layout {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 30px;
+    margin: 40px auto;
+    max-width: 1100px;
+}
+
+/* Result Card Styling */
+.result-card {
+    background: #fff;
+    border-radius: 10px;
+    padding: 25px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.result-card h2, .result-card h3 {
+    font-size: 22px;
+    margin-bottom: 15px;
+    color: #0078d7;
+}
+
+/* Highlight Top Career Matches */
+.result-card.matches {
+    background: #f0f8ff; /* subtle tint */
+}
+
+/* Checklist Style */
+.checklist li {
+    margin: 10px 0;
+    padding: 8px 12px;
+    background: #f5f7fa;
+    border-left: 4px solid #0078d7;
+    font-weight: 500;
+    text-align: left;
+}
+
+/* Pill Badges */
+.pill-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: center;
+}
+
+.pill {
+    background: #0078d7;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 25px;
+    font-size: 15px;
+    font-weight: 600;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+    transition: all 0.3s ease;
+}
+
+.pill:hover {
+    background: #005a9e;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+
+/* Job Insights Table */
+.insights-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.insights-table td {
+    padding: 8px;
+    border-bottom: 1px solid #eee;
+    text-align: left;
+}
+
+
+

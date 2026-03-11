@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Career Prediction Results</title>
+    <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <body>
+    <!-- Navigation bar -->
+    <nav>
+        <div class="nav-container">
+            <h2 class="logo">Career Recommender</h2>
+            <ul class="nav-links">
+                <li><a href="/">Home</a></li>
+                <li><a href="/about">About</a></li>
+                <li><a href="/#career-form">Predict</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Header -->
+    <section class="results-hero">
+        <h1>Your Career Results 🚀</h1>
+        <p>Explore your top matches, next steps, and personalized insights powered by AI.</p>
+    </section>
+
+    <!-- Results Grid -->
+    <div class="results-container grid-layout">
+
+        <!-- Predictions card -->
+        <div class="result-card matches">
+            <h2>Your Top Career Matches 🎉</h2>
+            <ol>
+                {% for career, confidence in predictions %}
+                    <li><strong>{{ career }}</strong> — Confidence: {{ confidence }}%</li>
+                {% endfor %}
+            </ol>
+        </div>
+
+        <!-- Guidance card -->
+        <div class="result-card">
+            <h3>Next Steps for {{ predictions[0][0] }}</h3>
+            <ul class="checklist">
+                {% for step in guidance[predictions[0][0]] %}
+                    <li>{{ step }}</li>
+                {% endfor %}
+            </ul>
+        </div>
+
+        <!-- Alternatives card -->
+        <div class="result-card">
+            <h3>Alternative Careers</h3>
+            <div class="pill-container">
+                {% for alt in alternatives %}
+                    <span class="pill">{{ alt }}</span>
+                {% endfor %}
+            </div>
+        </div>
+
+        <!-- Job Insights card -->
+        <div class="result-card">
+            <h3>Job Market Insights</h3>
+            <table class="insights-table">
+                <tr><td><strong>Demand:</strong></td><td>{{ job_insights[predictions[0][0]].demand }}</td></tr>
+                <tr><td><strong>Salary Range:</strong></td><td>{{ job_insights[predictions[0][0]].salary }}</td></tr>
+                <tr><td><strong>Trend:</strong></td><td>{{ job_insights[predictions[0][0]].trend }}</td></tr>
+            </table>
+        </div>
+
+        <!-- PDF Download card -->
+        <div class="result-card">
+            <h3>Download Your Career Roadmap</h3>
+            <p>Export your personalized career guidance as a PDF report.</p>
+            <a href="{{ url_for('download_pdf', career=predictions[0][0]) }}" class="btn-primary">Download PDF</a>
+        </div>
+
+        <!-- Try Again button -->
+        <div class="result-card">
+            <a href="/#career-form" class="btn-primary">Try Again</a>
+        </div>
+
+    </div>
+
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Career Recommender | Built with Flask & scikit-learn</p>
+        <p>
+            <a href="/">Home</a> | 
+            <a href="/about">About</a> | 
+            <a href="/#career-form">Predict</a>
+        </p>
+    </footer>
+
+    <script>
+        window.addEventListener("load", function() {
+            document.body.classList.add("loaded");
+        });
+    </script>
+</body>
+</html>
